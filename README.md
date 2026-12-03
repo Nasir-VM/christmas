@@ -20,14 +20,3 @@ https://nasir-vm.github.io/christmas/
 本倉庫僅含網頁及必要彙總資料，不包含 Notebook、報告、資料庫或完整逐筆評論。
 大型原始資料留在完整研究專案，不影響網頁圖表與 CSV 匯出。
 網頁保留原有研究署名與資料口徑。
-
-## 本機預覽
-
-```sh
-python3 -m http.server 18888 --bind 127.0.0.1
-```
-
-開啟 http://127.0.0.1:18888/ 。
-
-發布與維護：Nasir Lin（GitHub：nasircy）。
-資料來源：Inside Airbnb；評論發布不代表入住，刊登價格不代表成交價。
