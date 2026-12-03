@@ -4,7 +4,7 @@
 
 ## 部署
 
-GitHub Pages 使用 `main` 分支根目錄 `/`。預計網址：
+GitHub Pages 使用 `main` 分支根目錄 `/`。正式網站：
 
 https://nasir-vm.github.io/christmas/
 

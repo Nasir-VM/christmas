@@ -495,7 +495,7 @@ function csvDownload() {
 }
 
 function showSources() {
-    $("#sourceContent").innerHTML = `<p>本研究使用 <a href="https://insideairbnb.com/get-the-data/" target="_blank" rel="noopener">Inside Airbnb</a>，並參照其<a href="https://insideairbnb.com/data-assumptions/" target="_blank" rel="noopener">資料假設</a>。實際來源連結與 SHA256 另附於繳交包的「03_處理後資料／00_原始來源連結與清理紀錄.csv」。</p><h3>這個 demo 使用什麼資料？</h3><p>176,511 筆代表房源觀測、142,020 筆有效價格、1,386,071 則保留去重評論的彙總及東京 2023 報價個案。資料庫另含 480 則語意分析樣本，本網頁沒有呈現未執行的 NVIDIA 結果。</p><h3>年度代表快照原始來源</h3>${D.referenceSources.map(r => `<p style="margin:9px 0;font-size:12px"><a href="${esc(r.source_url)}" target="_blank" rel="noopener">${CN[r.city]} · ${r.snapshot} · listings.csv.gz</a></p>`).join("")}<h3>閱讀方式</h3><p>2026後續載體已回補，東京與紐約2023–2025皆涵蓋至12/31，三年日均可比較。冬季為同一曆年 1、2、12 月。評論發布不代表入住，刊登價不代表成交；詞彙提及不代表負面情緒。</p><p>網頁只讀取內嵌彙總資料，可離線開啟；切換及 CSV 匯出均在本機執行。</p>`;
+    $("#sourceContent").innerHTML = `<p>本研究使用 <a href="https://insideairbnb.com/get-the-data/" target="_blank" rel="noopener">Inside Airbnb</a>，並參照其<a href="https://insideairbnb.com/data-assumptions/" target="_blank" rel="noopener">資料假設</a>。實際來源連結與 SHA256 另附於繳交包的「03_處理後資料／00_原始來源連結與清理紀錄.csv」。</p><h3>這個網站使用什麼資料？</h3><p>176,511 筆代表房源觀測、142,020 筆有效價格、1,386,071 則保留去重評論的彙總及東京 2023 報價個案。資料庫另含 480 則語意分析樣本，本網頁沒有呈現未執行的 NVIDIA 結果。</p><h3>年度代表快照原始來源</h3>${D.referenceSources.map(r => `<p style="margin:9px 0;font-size:12px"><a href="${esc(r.source_url)}" target="_blank" rel="noopener">${CN[r.city]} · ${r.snapshot} · listings.csv.gz</a></p>`).join("")}<h3>閱讀方式</h3><p>2026後續載體已回補，東京與紐約2023–2025皆涵蓋至12/31，三年日均可比較。冬季為同一曆年 1、2、12 月。評論發布不代表入住，刊登價不代表成交；詞彙提及不代表負面情緒。</p><p>網頁只讀取內嵌彙總資料，可離線開啟；切換及 CSV 匯出均在本機執行。</p>`;
     $("#sourceModal").showModal();
 }
 
