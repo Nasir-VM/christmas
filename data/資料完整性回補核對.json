@@ -1,0 +1,145 @@
+{
+  "old_total": 1334543,
+  "total": 1386071,
+  "text_total": 1385989,
+  "added_total": 51528,
+  "by_city_year": [
+    {
+      "city": "New York City",
+      "record_year": 2023,
+      "reviews": 161575,
+      "first_review": "2023-01-01T00:00:00.000",
+      "last_review": "2023-12-31T00:00:00.000"
+    },
+    {
+      "city": "New York City",
+      "record_year": 2024,
+      "reviews": 124076,
+      "first_review": "2024-01-01T00:00:00.000",
+      "last_review": "2024-12-31T00:00:00.000"
+    },
+    {
+      "city": "New York City",
+      "record_year": 2025,
+      "reviews": 145420,
+      "first_review": "2025-01-01T00:00:00.000",
+      "last_review": "2025-12-31T00:00:00.000"
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2023,
+      "reviews": 227496,
+      "first_review": "2023-01-01T00:00:00.000",
+      "last_review": "2023-12-31T00:00:00.000"
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2024,
+      "reviews": 308266,
+      "first_review": "2024-01-01T00:00:00.000",
+      "last_review": "2024-12-31T00:00:00.000"
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2025,
+      "reviews": 419238,
+      "first_review": "2025-01-01T00:00:00.000",
+      "last_review": "2025-12-31T00:00:00.000"
+    }
+  ],
+  "observed_dates": [
+    {
+      "city": "New York City",
+      "record_year": 2023,
+      "observed_review_dates": 365
+    },
+    {
+      "city": "New York City",
+      "record_year": 2024,
+      "observed_review_dates": 366
+    },
+    {
+      "city": "New York City",
+      "record_year": 2025,
+      "observed_review_dates": 365
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2023,
+      "observed_review_dates": 365
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2024,
+      "observed_review_dates": 366
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2025,
+      "observed_review_dates": 365
+    }
+  ],
+  "added_by_city_year": [
+    {
+      "city": "New York City",
+      "record_year": 2023,
+      "added_reviews": 5095
+    },
+    {
+      "city": "New York City",
+      "record_year": 2024,
+      "added_reviews": 2091
+    },
+    {
+      "city": "New York City",
+      "record_year": 2025,
+      "added_reviews": 15272
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2023,
+      "added_reviews": 190
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2024,
+      "added_reviews": 4350
+    },
+    {
+      "city": "Tokyo",
+      "record_year": 2025,
+      "added_reviews": 24530
+    }
+  ],
+  "sources": [
+    {
+      "city": "New York City",
+      "snapshot": "2026-09-14",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-09-14/data/reviews.csv.gz",
+      "bytes": 120318684,
+      "sha256": "e20f5de3a2d3ee1898f3fe00b9480f552c8931efd0d2e18a8c40814d932a38f9",
+      "seconds": 11.7,
+      "original_rows": 999099,
+      "target_year_rows": 380183,
+      "min_source_date": "2009-05-25",
+      "max_source_date": "2026-09-14",
+      "download_filename": "New_York_City_reviews.csv.gz"
+    },
+    {
+      "city": "Tokyo",
+      "snapshot": "2026-09-25",
+      "url": "https://data.insideairbnb.com/japan/kant%C5%8D/tokyo/2026-09-25/data/reviews.csv.gz",
+      "bytes": 231135939,
+      "sha256": "b41b088b5604b80f93e4582080ec693978597d9340e70239f03d0a84070eea50",
+      "seconds": 19.9,
+      "original_rows": 1677064,
+      "target_year_rows": 805332,
+      "min_source_date": "2011-09-21",
+      "max_source_date": "2026-10-03",
+      "download_filename": "Tokyo_reviews.csv.gz"
+    }
+  ],
+  "scope": "Only review publication dates 2023–2025; later 2026 carriers supplement older snapshots; retained union is not a full-market census",
+  "original_37_country_db_changed": false,
+  "all_72_review_months_within_later_carrier_period": true
+}
